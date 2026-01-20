@@ -89,7 +89,8 @@ remove.packages("ActiGlobe")
 ```
 #### **comments:**
 
-<!-- record comments on local install here -->
+No issues installing locally
+
 
 ***
 
@@ -101,8 +102,7 @@ devtools::install_github("cwy20030/ActiGlobe", dependencies = TRUE, build_vignet
 
 #### **comments:**
 
-<!-- record comments on github install here -->
-
+No issues installing from GitHub
 ***
 
 
