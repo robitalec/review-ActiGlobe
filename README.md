@@ -12,7 +12,7 @@ Review: https://github.com/ropensci/software-review/issues/732
 * [ ] no return values: R2P
 * [ ] no examples: R2P
 * [X] fails CI checks
-* [ ] coverage 51%
+* [ ] coverage 60.1%
 * [ ] some goodpractice linters fail
   * [ ] coverage
   * [ ] no description date
