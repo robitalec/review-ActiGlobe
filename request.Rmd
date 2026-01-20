@@ -1,0 +1,57 @@
+---
+output: html_document
+params:
+    reviewer_first_name: "Jane"
+    banter: " "
+    JOSS: FALSE
+
+---
+
+Dear `r params$reviewer_first_name`
+
+Hi, this is Alec L. Robitaille from rOpenSci `r emo::ji("wave")`.
+
+`r params$banter`
+
+I'm writing to ask if you would be willing to review a package for rOpenSci.
+As you probably know, rOpenSci conducts peer review of R packages contributed to our collection in a manner similar to journals.
+
+The package is **`ActiGlobe`** by `r c(person("C. William", "Yao", email = "chun.william.yao.cnmtl@ssss.gouv.qc.ca", role = c("aut","cre","cph"), comment = c(ORCID="0000-0002-7234-7375")),
+             person("Giorgio", "Varesco", email = "giorgio.varesco@umontreal.ca", role = c("aut","ctb"), comment = c(ORCID="0000-0001-9385-6972")),
+			 person("François", "Bieuzen", email = "fbieuzen@insquebec.org", role = c("aut","ctb"), comment = c(ORCID="0000-0002-9690-9168")),
+             person("Guido", "Simonelli", email = "guido.simonelli@umontreal.ca", role = c("aut","ctb","fnd"), comment = c(ORCID="0000-0002-5400-319X")))`:
+
+> Cross-continental travel and local practices of daylight saving time can induce a time shift. When left unadjusted, it can lead to biases in interpreting wearable measures. This research tool streamlines data processing and analysis (e.g., cosinor analysis, circularized kernel density estimation) for longitudinal recordings. Together with additional features such as exporting daily wearable measures and creating visual reports, it aims to facilitate research on longitudinal wearable measurements. To learn its application, please refer to the provided vignettes for a brief tutorial. This tool is developed based on the methodology detailed in: Varesco, G. Yao, C. W., Dubé, E., Simonelli, G., Bieuzen, F., (2024) <doi:10.1113/ep092195>.
+
+
+You can find it on GitHub [here](https://github.com/cwy20030/ActiGlobe, https://cwy20030.github.io/ActiGlobe/).
+We conduct our open review process via GitHub as well, [here](https://github.com/ropensci/software-review/issues/732).
+
+
+If you accept, note that we ask reviewers to complete reviews in three weeks.
+(We’ve found it takes a similar amount of time to review a package as an academic paper.)
+
+Our [reviewers guide] details what we look for in a package review and includes links to example reviews.
+Our standards are detailed in our [packaging guide], and we provide a reviewer [template] for you to use.
+You can also use package [pkgreviewr] to help set up and guide your review.
+If you have questions or feedback, feel free to ask me or post to the [rOpenSci forum].
+You can also try the rOpenSci Slack community.
+If you accept to review and are not already a member of the Slack community, please let me know so I can invite you.
+
+`r if(params$JOSS){"The authors have also chosen to jointly submit their package to the Journal of Open Source Software, so this package includes a short paper.md manuscript describing the software that we ask you include in your review."}`
+
+Are you able to review?
+If you cannot, suggestions for alternate reviewers are always helpful.
+If I don't hear from you within a week, I will assume you are unable to review at this time.
+
+Thank you for your time.
+
+Sincerely,
+
+Alec L. Robitaille
+
+[reviewers guide]: https://ropensci.github.io/dev_guide/reviewerguide.html
+[packaging guide]: https://ropensci.github.io/dev_guide/building.html
+[template]: https://ropensci.github.io/dev_guide/reviewtemplate.html
+[rOpenSci forum]: https://discuss.ropensci.org/
+[pkgreviewr]: https://github.com/ropenscilabs/pkgreviewr
