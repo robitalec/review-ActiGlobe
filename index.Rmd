@@ -73,7 +73,7 @@ sessionInfo()
 
 
 ```{r pkg_dir, echo = F}
-pkg_dir <- "/home/alecr/Documents/Local-git/ActiGlobe"
+pkg_dir <- "../ActiGlobe"
 ```
 
 ## Test installation
