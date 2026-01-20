@@ -7,14 +7,16 @@ Review: https://github.com/ropensci/software-review/issues/732
 
 ## TODO
 
-* [ ] codemeta.json missing
-* [ ] contributing missing
-* [ ] no return values: ggCosinorM, Num2UTC, R2P, TAdjust, TZ2UTC, UTC2Num
+* [X] codemeta.json missing
+* [X] contributing missing
+* [ ] no return values: R2P
 * [ ] no examples: R2P
-* [ ] fails CI checks
-* [ ] coverage 4.9%
+* [X] fails CI checks
+* [ ] coverage 51%
 * [ ] some goodpractice linters fail
   * [ ] coverage
+  * [ ] no description date
+  * [ ] no import package as whole
   * [ ] cyclocomp: ggCosinorM, Act2Daily, CosinorM, CosinorM.KDE, write.cosinor, Rad2Hr
 * [ ] some function names duplicated in other packages
   * [ ] DST from ibelief, stream
