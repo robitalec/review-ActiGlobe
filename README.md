@@ -21,10 +21,14 @@ Editor
  - {CircaCP}, last updated on [CRAN](https://cran.r-project.org/web/packages/CircaCP/) 2025-11, not on GitHub
  - {GGIR}, last updated on [CRAN](https://cran.r-project.org/web/packages/GGIR/) 2025-09, last updated on [GitHub](https://github.com/wadpac/GGIR) 2025-12
  - {nparACT}, last updated on [CRAN](https://cran.r-project.org/web/packages/nparACT/) 2025-12, last updated on [GitHub](https://github.com/ChristineBlume/nparACT) 2025-12
+* [X] Check that mandatory parts of template are complete. If not, direct authors toward appropriate instructions.
+* [X] For packages needing continuous integration on multiple platforms (cf criteria in this section of the CI chapter) make sure the package gets tested on multiple platforms (having the package built on several operating systems via GitHub Actions for instance).
 * [ ] Wherever possible when asking for changes, direct authors to automatic tools such as usethis and styler, and to online resources (sections of this guide, sections of the R packages book) to make your feedback easier to use. Example of editor’s checks.
 * [ ] Ideally, the remarks you make should be tackled before reviewers start reviewing.
 * [ ] If initial checks show major gaps, request changes before assigning reviewers. If the author mentions changes might take time, apply the holding label via typing @ropensci-review-bot put on hold. You’ll get a reminder every 90 days (in the issue) to check in with the package author(s).
 * [ ] If the package raises a new issue for rOpenSci policy, start a conversation in Slack or open a discussion on the rOpenSci forum to discuss it with other editors (example of policy discussion).
+
+
 
 
 ## Checks
