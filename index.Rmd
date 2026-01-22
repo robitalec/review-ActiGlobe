@@ -158,8 +158,44 @@ devtools::spell_check(pkg_dir)
 
 #### **comments:**
 
-<!-- record comments on metadata files here -->
+Some seem to be due to words splitting when reflowed to the margin, others just typos, etc.
 
+```
+> devtools::spell_check(pkg_dir)
+  WORD                 FOUND IN
+actigrpahy           Time-Shift.Rmd:21
+activies             FlyEast_adj.Rd:10,12
+appened              write.cosinor.Rd:70
+arge                 CosinorM.KDE.Rd:31
+athelets             FlyEast_adj.Rd:27
+                     FlyEast.Rd:24
+correspondance       CosinorM.KDE.Rd:23
+                     CosinorM.KDE.Rd:5,45,70,103
+                     CosinorM.Rd:45,57
+                     ggCosinorM.Rd:27,34,50,54
+                     write.cosinor.Rd:42,44,79
+                     description:1
+                     NEWS.md:16,82
+                     README.md:169,172
+                     Circadian-Analysis.Rmd:19,84,105,146,226,244,265
+                     Introduction.Rmd:200
+                     Time-Shift.Rmd:122
+ecnometrics          README.md:172
+Eocnometry           Circadian-Analysis.Rmd:127
+FlyEas               NEWS.md:64
+jetleg               FlyEast_adj.Rd:26
+                     FlyEast.Rd:23
+moothing             CosinorM.KDE.Rd:27
+paralelle            NEWS.md:26
+POSXct               NEWS.md:30
+requisits            Graphic-Report.Rmd:64
+Residaul             CosinorM.KDE.Rd:153
+rhythmetry           Circadian-Analysis.Rmd:226
+rhythmometry         CosinorM.KDE.Rd:241
+                     CosinorM.Rd:176
+Sqaure               Circadian-Analysis.Rmd:57,107
+trapizoid            CosinorM.KDE.Rd:60,90
+```
 ***
 
 ## Review test suite:
