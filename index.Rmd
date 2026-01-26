@@ -116,7 +116,23 @@ devtools::check(pkg_dir)
 ```
 #### **comments:**
 
-<!-- record comments on checks here -->
+─  checking installed package size ... INFO
+     installed size is 22.2Mb
+     sub-directories of 1Mb or more:
+       Manuscript   8.9Mb
+       doc         10.1Mb
+       help         2.6Mb
+       
+[ FAIL 1 | WARN 0 | SKIP 0 | PASS 201 ]
+
+══ Failed tests ════════════════════════════════════════════════════════════════
+── Failure ('test-TimeFormat.R:66:5'): TimeFormat handles 12-hour format with AM/PM ──
+Expected `res2` to equal `c("11:30:45 PM", "08:15:20 AM")`.
+Differences:
+`actual`:   "11:30:45 "   "08:15:20 "  
+`expected`: "11:30:45 PM" "08:15:20 AM"
+
+
 
 ***
 
@@ -127,8 +143,45 @@ devtools::test(pkg_dir)
 ```
 #### **comments:**
 
-<!-- record comments on tests here -->
+```
+── Failed tests ────────────────────────────────────────────────────────────────────────────────────────
+Error (test-ggActiGlobe.R:9:3): ggActiGlobe returns a ggplot object with expected structure
+Error in `list2(na.rm = na.rm, ...)`: object 'ffi_list2' not found
+Backtrace:
+    ▆
+ 1. └─ActiGlobe::ggActiGlobe(...) at test-ggActiGlobe.R:9:3
+ 2.   └─ggplot2::geom_point(alpha = 0.5, shape = 16) at ActiGlobe/R/ggActiGlobe.R:167:5
+ 3.     ├─ggplot2::layer(...)
+ 4.     └─rlang::list2(na.rm = na.rm, ...)
 
+Error (test-ggCosinorM.R:19:5): ggCosinorM returns a ggplot object with expected structure
+Error in `list2(na.rm = na.rm, orientation = orientation, arrow = arrow, arrow.fill = arrow.fill, lineend = lineend, linejoin = linejoin, linemitre = linemitre, ...)`: object 'ffi_list2' not found
+Backtrace:
+    ▆
+ 1. └─ActiGlobe::ggCosinorM(...) at test-ggCosinorM.R:19:5
+ 2.   └─ActiGlobe:::PlotFit(GGplot, NewT, FitPred, ci, YMin, YMax) at ActiGlobe/R/ggCosinorM.R:154:3
+ 3.     └─ggplot2::geom_line(...) at ActiGlobe/R/ggCosinorM.R:481:3
+ 4.       ├─ggplot2::layer(...)
+ 5.       └─rlang::list2(...)
+
+Failure (test-TimeFormat.R:66:5): TimeFormat handles 12-hour format with AM/PM
+Expected `res2` to equal `c("11:30:45 PM", "08:15:20 AM")`.
+Differences:
+`actual`:   "11:30:45 "   "08:15:20 "  
+`expected`: "11:30:45 PM" "08:15:20 AM"
+
+
+Error (test-write.cosinor.R:33:5): write.cosinor exports PDF and summary CSV correctly
+Error in `list2(na.rm = na.rm, ...)`: object 'ffi_list2' not found
+Backtrace:
+    ▆
+ 1. └─ActiGlobe::write.cosinor(...) at test-write.cosinor.R:33:5
+ 2.   └─ggplot2::geom_point(aes(color = "Original Measure")) at ActiGlobe/R/write.cosinor.R:199:17
+ 3.     ├─ggplot2::layer(...)
+ 4.     └─rlang::list2(na.rm = na.rm, ...)
+
+[ FAIL 4 | WARN 0 | SKIP 0 | PASS 164 ]
+```
 ***
 
 
@@ -138,8 +191,15 @@ devtools::test(pkg_dir)
 goodpractice::gp(pkg_dir)
 ```
 #### **comments:**
+```
+Warning in MYPREPS[[prep]](state, quiet = quiet) :
+  Prep step for test coverage failed.
+```
 
-<!-- record comments on goodpractice here -->
+Long lines
+
+avoid sapply() in GuessTZ
+
 
 ***
 
@@ -204,7 +264,6 @@ trapizoid            CosinorM.KDE.Rd:60,90
 
 ```{r pkg_coverage}
 covr::package_coverage(pkg_dir)
-
 ```
 
 ### inspect [tests](https://github.com/cwy20030/ActiGlobe, https://cwy20030.github.io/ActiGlobe//blob/master/tests/testthat)
@@ -212,8 +271,17 @@ covr::package_coverage(pkg_dir)
 
 #### **comments:**
 
-<!-- record comments on testing suite here -->
+```
+══ Failed tests ════════════════════════════════════════════════════════════════
+── Failure ('test-TimeFormat.R:66:5'): TimeFormat handles 12-hour format with AM/PM ──
+Expected `res2` to equal `c("11:30:45 PM", "08:15:20 AM")`.
+Differences:
+`actual`: "11:30:45 " "08:15:20 "
+`expected`: "11:30:45 PM" "08:15:20 AM"
 
+
+[ FAIL 1 | WARN 0 | SKIP 0 | PASS 201 ]
+```
 
 ***
 
