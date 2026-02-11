@@ -103,6 +103,7 @@ devtools::install_github("cwy20030/ActiGlobe", dependencies = TRUE, build_vignet
 #### **comments:**
 
 No issues installing from GitHub
+
 ***
 
 
@@ -191,15 +192,35 @@ Backtrace:
 goodpractice::gp(pkg_dir)
 ```
 #### **comments:**
+
 ```
-Warning in MYPREPS[[prep]](state, quiet = quiet) :
-  Prep step for test coverage failed.
+── GP ActiGlobe ───────────────────────────────────────────────────────────────────────────────────────
+
+It is good practice to
+
+  ✖ avoid long code lines, it is bad for readability. Also, many people prefer
+    editor windows that are about 80 characters wide. Try make your lines shorter than 80
+    characters
+
+    R/Date2TotalT.R:28:81
+    R/DST.R:32:81
+    tests/testthat/test-DateFormat.R:17:81
+    tests/testthat/test-ggCosinorM.R:32:81
+    tests/testthat/test-ggCosinorM.R:45:81
+    ... and 6 more lines
+
+  ✖ not import packages as a whole, as this can cause name clashes between the
+    imported packages. Instead, import only the specific functions you need.
+  ✖ checking tests ... Running ‘testthat.R’ ERROR Running the tests in
+    ‘tests/testthat.R’ failed. Last 13 lines of output: Updating the summary file [ FAIL 1
+    | WARN 0 | SKIP 0 | PASS 201 ] ══ Failed tests
+    ════════════════════════════════════════════════════════════════ ── Failure
+    ('test-TimeFormat.R:66:5'): TimeFormat handles 12-hour format with AM/PM ── Expected
+    `res2` to equal `c("11:30:45 PM", "08:15:20 AM")`. Differences: `actual`: "11:30:45 "
+    "08:15:20 " `expected`: "11:30:45 PM" "08:15:20 AM" [ FAIL 1 | WARN 0 | SKIP 0 | PASS
+    201 ] Error: ! Test failures. Execution halted
+─────────────────────────────────────────────────────────────────────────────────────────────────────── 
 ```
-
-Long lines
-
-avoid sapply() in GuessTZ
-
 
 ***
 
